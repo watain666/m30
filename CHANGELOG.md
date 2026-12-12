@@ -4,6 +4,14 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/).
 
+## [0.1.27] - 2026-12-12
+
+### Changed
+- Normalize loudness across all 79 Day 1–30 audio recordings to `-16 LUFS` with true-peak limiting so playback stays consistent and audible alongside mobile navigation prompts.
+
+### Fixed
+- Correct the AI guide audio file path in `content/day/guide/_index.md`.
+
 ## [0.1.26] - 2026-08-04
 
 ### Fixed
